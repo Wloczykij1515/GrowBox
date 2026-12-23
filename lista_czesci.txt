@@ -3,5 +3,5 @@ czujnik wilgotności 2x
 czujnik temperatury 2x
 MOSFET AO3400A 3x
 3 wentylatory
-lampa LED z pełnym spektrum
-nawilżacz powietrza
+lampa LED z pełnym spektrum (ON/OFF)
+nawilżacz powietrza (ON/OFF)
