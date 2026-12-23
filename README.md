@@ -106,6 +106,9 @@ flowchart TD
     E <-->|Wi-Fi| K[Aplikacja mobilna]
 ```
 
+## Schemat elektroniczny systemu
+[![Schemat GrowBox](schemat.png)](https://app.cirkitdesigner.com/project/122d1087-5a2c-4b58-a688-ed95eac112e6?view=interactive_preview)
+
 ## 📱 Monitorowanie zdalne
 
 System będzie umożliwiał użytkownikowi sprawdzanie aktualnego
